@@ -1,0 +1,30 @@
+\chapter{Introduction}
+
+
+The characteristic White position of the King's Indian Attack arises
+after these opening moves: Nf3,Pg3,Bg2,Pd3,Nbd2, Pe4
+\newchessgame[id=CharacteristicWhitePosition,
+setwhite={pa2,pb2,pc2,pd3,pe4,pf2,pg3,ph2,ra1,bc1,qd1,rf1,Kg1,bg2,nd2,nf3},
+addblack={},
+storefen=CharacteristicWhitePosition]
+\begin{figure}[H]
+\lfigure
+\centering
+\chessboard[showmover=false]
+\caption*{Fig.\thefigurecnt\\Characteristic White Kings Indian Attack Opening Position}
+\end{figure}
+
+\section{Reversed King's Indian}
+\newchessgame[id=KIAFrench,
+storefen=KIAFrench]
+\mainline{1. e4 e6 2. d3 d5 3. Nd2 c5
+4. Ngf3 Nc6}
+\begin{figure}[H]
+\lfigure
+\centering
+\chessboard[showmover=true]
+\caption*{Fig.\thefigurecnt\\Characteristic Kings Indian Attack vs French}
+\end{figure}
+
+\section{KIA French}
+
